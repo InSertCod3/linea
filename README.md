@@ -1,5 +1,4 @@
-## How to run
-`node server.js`# 📐 DIY Wheel Alignment Dashboard
+# 📐 DIY Wheel Alignment Dashboard
 
 A browser-based wheel alignment tool that uses **smartphones as wheel-mounted sensors** to measure **camber and toe** in real time.  
 Designed for garage use, track prep, and DIY alignment without expensive equipment.
